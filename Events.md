@@ -2,7 +2,8 @@
 ## - Using Events 
 - In the `onEvent(Stulu::Event& e)` function in any layer you can dispatch Events
 - Create a `Stulu::EventDispatcher(Stulu::Event)`
-- Now dispatch the Event with `EventDispatcher::dispatch<Stulu::EventType>(ST_BIND_EVENT_FN(function))`
+- Now dispatch the Event with `EventDispatcher::dispatch<Stulu::EventType>(ST_BIND_EVENT_FN(EventFunction))`
+- The Event function should return a bool and take the Event as paramenter `bool onWindowClose(WindowCloseEvent& e)`
 ```
 void ExampleLayer::onEvent(Stulu::Event& e) {
 	EventDispatcher dispacther(e);
