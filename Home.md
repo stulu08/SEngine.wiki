@@ -4,4 +4,5 @@
 </p>
 
 
-## [Getting Started](https://github.com/stulu08/SEngine/wiki/Set-everything-up)
+## [- Set everything up](https://github.com/stulu08/SEngine/wiki/Set-everything-up)
+## [- Create your Application](https://github.com/stulu08/SEngine/wiki/Set-everything-up)
