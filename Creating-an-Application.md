@@ -13,8 +13,10 @@ public:
 	}
 };
 ```
-- And now to tell the Engine what your application is, define the `Stulu::CreateApplication` function in a .cpp file and return your Application as an pointer
+- And now to tell the Engine what your application is, define the `Stulu::CreateApplication` functionin a .cpp file and return your Application as an pointer  and dont forget to `#include <Stulu/Core/EntryPoint.h>` 
 ```
+#include <Stulu/Core/EntryPoint.h>
+
 Stulu::Application* Stulu::CreateApplication() {
 	return new TestApp();
 }
