@@ -1,1 +1,0 @@
-# [Continue with Shaders](https://github.com/stulu08/SEngine/wiki/Shaders)
