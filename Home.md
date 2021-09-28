@@ -5,4 +5,3 @@
 
 # Getting started
 ### [- Set everything up](https://github.com/stulu08/SEngine/wiki/Set-everything-up)
-### [- Creating an Application](https://github.com/stulu08/SEngine/wiki/Creating-an-Application)
